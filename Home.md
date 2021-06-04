@@ -1,6 +1,7 @@
-<center><big><b>1. Create development VPC manually </b></big></center><br>
+<link rel="stylesheet" type="text/css" href="auto-number-title.css" />
 
-#### . Creating a custom mode network griffin-dev-vpc  
+# Create development VPC manually<br>
+## Creating a custom mode network griffin-dev-vpc  
 
 ```
 gcloud compute networks create griffin-dev-vpc \
